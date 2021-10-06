@@ -343,7 +343,7 @@ Ketika setelah melakukan force resolve, fungsi cloud save dapat berjalan normal 
 </table><br>
 
 ## 6. Reusable Codes<br>
-Dalam projet ini tidak ada Reusable Codes. <br>
+Dalam project ini tidak ada Reusable Codes. <br>
 
 ## 7. Other Notes<br>
 Tidak ada catatan. <br>
